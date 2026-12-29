@@ -180,7 +180,7 @@ jobs:
           rust-toolchain: stable
 
       - name: Setup vx
-        uses: loonghao/vx@main
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -209,7 +209,7 @@ jobs:
           rust-toolchain: stable
 
       - name: Setup vx
-        uses: loonghao/vx@main
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 

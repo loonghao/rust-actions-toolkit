@@ -79,7 +79,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Setup vx
-        uses: loonghao/vx@main
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -171,7 +171,7 @@ jobs:
 
       - name: Setup vx
         if: steps.check-pyproject.outputs.exists == 'true'
-        uses: loonghao/vx@main
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 

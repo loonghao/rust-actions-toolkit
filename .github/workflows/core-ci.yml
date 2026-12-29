@@ -99,7 +99,7 @@ jobs:
 
       # vx - Universal Tool Manager (replaces dtolnay/rust-toolchain + rust-cache + sccache)
       - name: Setup vx
-        uses: loonghao/vx@main
+        uses: vx-org/vx@v0.9.42
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
